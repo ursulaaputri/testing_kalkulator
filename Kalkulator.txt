@@ -1,0 +1,54 @@
+<html>
+<head>
+<title>Kalkulator Tambah dan Kurang</title>
+
+<script>
+function tambah(){
+    var a = Number(document.getElementById("bil1").value);
+    var b = Number(document.getElementById("bil2").value);
+    var hasil = a + b;
+    document.getElementById("hasil").value = hasil;
+}
+
+function kurang(){
+    var a = Number(document.getElementById("bil1").value);
+    var b = Number(document.getElementById("bil2").value);
+    var hasil = a - b;
+    document.getElementById("hasil").value = hasil;
+}
+</script>
+
+</head>
+
+<body>
+
+<h1>Kalkulator Tambah/Kurang</h1>
+
+<table border="1" cellpadding="8">
+<tr>
+<td>Bilangan 1</td>
+<td><input type="number" id="bil1"></td>
+</tr>
+
+<tr>
+<td>Bilangan 2</td>
+<td><input type="number" id="bil2"></td>
+</tr>
+
+<tr>
+<td></td>
+<td>
+<button onclick="tambah()">Tambah</button>
+<button onclick="kurang()">Kurang</button>
+</td>
+</tr>
+
+<tr>
+<td>Hasil</td>
+<td><input type="text" id="hasil" readonly></td>
+</tr>
+
+</table>
+
+</body>
+</html>

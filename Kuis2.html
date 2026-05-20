@@ -1,0 +1,68 @@
+<html>
+<head>
+<title>Buat Akun</title>
+
+<script>
+
+function buatAkun(){
+
+var user = document.getElementById("user").value;
+var pass1 = document.getElementById("pass1").value;
+var pass2 = document.getElementById("pass2").value;
+
+if(user=="" || pass1=="" || pass2==""){
+alert("Data tidak boleh kosong");
+return;
+}
+
+if(user.length <6 || user.length >8){
+alert("Username harus 6-8 karakter");
+return;
+}
+
+if(pass1.length <8){
+alert("Password minimal 8 karakter");
+return;
+}
+
+if(pass1 != pass2){
+alert("Perbaiki password");
+return;
+}
+alert("Sukses buat akun");
+}
+
+</script>
+
+</head>
+
+<body>
+
+<table border="1" cellpadding="6">
+
+<tr>
+<td>Username:</td>
+<td><input type="text" id="user"></td>
+</tr>
+
+<tr>
+<td>Password Baru:</td>
+<td><input type="password" id="p1"></td>
+</tr>
+
+<tr>
+<td>Ulangi Password:</td>
+<td><input type="password" id="p2"></td>
+</tr>
+
+<tr>
+<td></td>
+<td>
+<button onclick="buatAkun()">Buat Akun</button>
+</td>
+</tr>
+
+</table>
+
+</body>
+</html>

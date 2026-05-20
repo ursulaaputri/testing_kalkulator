@@ -1,0 +1,95 @@
+<html>
+<head>
+<title>Kalkulator Putri</title>
+
+<style>
+/* Mengatur font seluruh halaman */
+body{
+    font-family: Arial;
+}
+
+/* Styling kotak kalkulator */
+.kalkulator{
+    width: 200px; /* lebar kalkulator */
+    border: 2px solid #999; /* garis pinggir */
+    padding: 10px; /* jarak isi ke pinggir */
+}
+
+/* Styling layar (input tempat tampil angka) */
+#layar{
+    width: 180px;
+    height: 30px;
+    margin-bottom: 10px; /* jarak ke tombol */
+    text-align: right; /* angka rata kanan */
+}
+
+/* Styling tombol */
+button{
+    width: 40px;
+    height: 40px;
+    margin: 3px;
+    font-size: 16px;
+}
+</style>
+
+<script>
+//Fungsinya untuk menampilkan angka atau operator ke layar
+function tampilkan(angka){
+    document.getElementById("layar").value += angka;
+}
+
+//Fungsinya untuk menghitung hasil
+function hitung(){
+    var hasil = document.getElementById("layar").value; // ambil isi layar
+    document.getElementById("layar").value = eval(hasil); // hitung pakai eval
+}
+
+//Fungsinya untuk menghapus isi layar
+function bersih(){
+    document.getElementById("layar").value = "";
+}
+</script>
+</head>
+
+<body>
+
+<!-- Container utama kalkulator -->
+<div class="kalkulator">
+
+<!-- Input sebagai layar -->
+<input type="text" id="layar">
+
+<br>
+
+<!-- Tombol angka dan operator -->
+<button onclick="tampilkan('1')">1</button>
+<button onclick="tampilkan('2')">2</button>
+<button onclick="tampilkan('3')">3</button>
+<button onclick="tampilkan('+')">+</button>
+
+<br>
+
+<button onclick="tampilkan('4')">4</button>
+<button onclick="tampilkan('5')">5</button>
+<button onclick="tampilkan('6')">6</button>
+<button onclick="tampilkan('-')">-</button>
+
+<br>
+
+<button onclick="tampilkan('7')">7</button>
+<button onclick="tampilkan('8')">8</button>
+<button onclick="tampilkan('9')">9</button>
+<button onclick="tampilkan('*')">x</button>
+
+<br>
+
+<!-- Tombol clear, nol, hasil, dan bagi -->
+<button onclick="bersih()">C</button>
+<button onclick="tampilkan('0')">0</button>
+<button onclick="hitung()">=</button>
+<button onclick="tampilkan('/')">/</button>
+
+</div>
+
+</body>
+</html>

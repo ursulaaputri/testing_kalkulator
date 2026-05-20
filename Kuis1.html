@@ -1,0 +1,57 @@
+<html>
+<head>
+<title>Login</title>
+
+<script>
+
+function cekLogin(){
+var user = document.getElementById("user").value;
+var pass= document.getElementById("pass").value;
+
+if(user.length != 6){
+alert("Username memiliki 6 karakter");
+return;
+}
+
+if(pass.length < 6 || pass.length > 8){
+alert("Password mempunyai 6-8 karakter");
+return;
+}
+
+if(user=="MHS001" && pass=="platform"){
+alert("Login berhasil");
+}
+else{
+alert("Login gagal");
+}
+}
+</script>
+
+</head>
+
+<body>
+
+
+<table border="1" cellpadding="6">
+
+<tr>
+<td>Username:</td>
+<td><input type="text" id="user"></td>
+</tr>
+
+<tr>
+<td>Password:</td>
+<td><input type="password" id="pass"></td>
+</tr>
+
+<tr>
+<td></td>
+<td>
+<button onclick="cekLogin()">Login</button>
+</td>
+</tr>
+
+</table>
+
+</body>
+</html>

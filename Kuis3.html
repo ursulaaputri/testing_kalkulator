@@ -1,0 +1,72 @@
+<html>
+<head>
+<title>Registrasi</title>
+
+<script>
+function registrasi(){
+
+let nama = document.getElementById("nama").value;
+let nim = document.getElementById("nim").value;
+let prodi = document.getElementById("prodi").value;
+let tgl = document.getElementById("tgl").value;
+
+if(nama=="" || nim=="" || prodi=="" || tgl==""){
+alert("Semua data tidak boleh kosong");
+return;
+}
+
+if(!hasil){
+alert("Format tanggal harus 08-11-2001");
+return;
+}
+
+let tanggal = parseInt(hasil[1]);
+let bulan = parseInt(hasil[2]);
+let tahun = parseInt(hasil[3]);
+
+let hari = new Date(tahun, bulan, 0).getDate();
+
+if(tanggal > hari){
+alert("Tanggal tidak sesuai dengan bulan/tahun");
+return;
+}
+
+alert("Registrasi Sukses");
+
+}
+</script>
+
+</head>
+
+<body>
+<table border="1" cellpadding="6">
+
+<tr>
+<td>Nama:</td>
+<td><input type="text" id="nama"></td>
+</tr>
+
+<tr>
+<td>NIM:</td>
+<td><input type="text" id="nim"></td>
+</tr>
+
+<tr>
+<td>Prodi:</td>
+<td><input type="text" id="prodi"></td>
+</tr>
+
+<tr>
+<td>Tanggal Lahir:</td>
+<td><input type="text" id="tgl"></td>
+</tr>
+
+<tr>
+<td></td>
+<td><button onclick="registrasi()">Registrasi</button></td>
+</tr>
+
+</table>
+
+</body>
+</html>
